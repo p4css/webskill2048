@@ -2,6 +2,17 @@
 
 Web Skills 2048 是一組支援 Codex 與 Claude Code 的網頁敘事技能。每個技能都有 `SKILL.md`，提供何時使用、實作步驟與檢查重點，並附上可重用的範例程式、素材或圖資。三個技能可依專案需求個別使用。
 
+## 用 ChatGPT 桌面 App 安裝
+
+在 ChatGPT 桌面 App 切換到 **Codex**，開啟本機對話，再貼上以下提示詞。整個流程可在 App 內完成。
+
+```text
+請幫我從以下 GitHub repository 安裝 Web Skills 2048 的三個技能，讓這台電腦上的各個 Codex 專案都能使用。請保留共用素材和臺灣地圖圖資，完成後確認三個技能都能被 Codex 找到。
+https://github.com/p4css/webskill2048
+```
+
+安裝後可在 Codex 輸入 `$large-image-scroll` 試用大圖捲動技能。
+
 ## 一行指令安裝
 
 在 macOS、Linux 或 WSL 中，從**要使用技能的專案根目錄**執行對應指令。需要 `curl` 與 Git，指令會下載並執行本 repository 的 [安裝腳本](install.sh)。
